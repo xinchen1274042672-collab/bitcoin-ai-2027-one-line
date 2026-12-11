@@ -21,7 +21,8 @@ leaves the outcome to be measured.
 python main.py
 ```
 
-That is the whole program: it prints the line above and nothing else.
+That is the whole program: it writes the line above to `/output/entry.txt`
+(`MAKEFUN_OUTPUT_DIR` stands in for `/output` outside the grader) and prints it.
 
 ## License
 
